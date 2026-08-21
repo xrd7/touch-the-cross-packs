@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "translation": "kjv",
+  "scope": "self-contained",
+  "bundle_bytes_target": 26214400,
+  "bundles": [
+    {
+      "n": 1,
+      "file": "bundle-001.tar",
+      "bytes": 26705920,
+      "sha256": "a7737e038b0889f25fb05d254048c13bfd5b298951490ddf0cd0cd9a4bb503b5",
+      "readings": 203
+    },
+    {
+      "n": 2,
+      "file": "bundle-002.tar",
+      "bytes": 26839040,
+      "sha256": "ac1acb065704ce0ad0d1490b7e46a68b70b7715fee18a90921d47470093bb4b1",
+      "readings": 183
+    },
+    {
+      "n": 3,
+      "file": "bundle-003.tar",
+      "bytes": 26767360,
+      "sha256": "62d5e751712ba68114396eed8ff1c8d88e77fd242c49da5870dd1cbc4f0c2ae7",
+      "readings": 175
+    },
+    {
+      "n": 4,
+      "file": "bundle-004.tar",
+      "bytes": 27013120,
+      "sha256": "d8dea90bd0bc9f874ef71f4463c0e2ea07f1ff04b21e9c55161fe5e23ed72420",
+      "readings": 226
+    },
+    {
+      "n": 5,
+      "file": "bundle-005.tar",
+      "bytes": 26951680,
+      "sha256": "f0fdd156c6718ed5546995aac387ec485ccf6e23e23758652e25712c87ad787c",
+      "readings": 219
+    },
+    {
+      "n": 6,
+      "file": "bundle-006.tar",
+      "bytes": 27279360,
+      "sha256": "f073450d7dd3d17a7fea1350b61b453ccec62cb5b2c1734353d57a82a076c9f6",
+      "readings": 309
+    },
+    {
+      "n": 7,
+      "file": "bundle-007.tar",
+      "bytes": 27228160,
+      "sha256": "278714502f075c48428e825b28561b3367578593f48267a6a7e66ce48a94621b",
+      "readings": 308
+    },
+    {
+      "n": 8,
+      "file": "bundle-008.tar",
+      "bytes": 27187200,
+      "sha256": "d9b0fe2577998b769683be33180d0451f43e3056bd0a913beb4279c10d02e322",
+      "readings": 300
+    },
+    {
+      "n": 9,
+      "file": "bundle-009.tar",
+      "bytes": 27258880,
+      "sha256": "cd2a5453f32243db32fa25aa08b1bcf10fbaeaf01b0f44db2110df6ca74bbe18",
+      "readings": 317
+    },
+    {
+      "n": 10,
+      "file": "bundle-010.tar",
+      "bytes": 27310080,
+      "sha256": "e8088353cdcefa90e6486f19cdea832f65fc54e31a55d67258b24c6447a67e9e",
+      "readings": 329
+    },
+    {
+      "n": 11,
+      "file": "bundle-011.tar",
+      "bytes": 27320320,
+      "sha256": "c596bd2a0b769eb3ba0e2a8b59b2285c573dd69859a498b2d2cdbdb1afeaa16a",
+      "readings": 313
+    },
+    {
+      "n": 12,
+      "file": "bundle-012.tar",
+      "bytes": 27340800,
+      "sha256": "563906ae63075fbc0ae99e6abddfdede5b3a082f6d22e131e49d29e849c5aa95",
+      "readings": 336
+    },
+    {
+      "n": 13,
+      "file": "bundle-013.tar",
+      "bytes": 27258880,
+      "sha256": "e4628b1e38241d4e1bfbd96c3ea1336ef118833dc41aea579246129036dd04a6",
+      "readings": 320
+    },
+    {
+      "n": 14,
+      "file": "bundle-014.tar",
+      "bytes": 27074560,
+      "sha256": "a354281556d07a8920d80b3279bcb6f7ef2d866d54d5176c164a9d5ddf7682be",
+      "readings": 250
+    },
+    {
+      "n": 15,
+      "file": "bundle-015.tar",
+      "bytes": 26920960,
+      "sha256": "f81dda166dfd77102770e3b02bb0a4913ae471392073d22d90e41a892691c17e",
+      "readings": 226
+    },
+    {
+      "n": 16,
+      "file": "bundle-016.tar",
+      "bytes": 26900480,
+      "sha256": "1764468cdb14fff3bad92ea29ebba1486abbf448aa772ba9b167e0187fa74d61",
+      "readings": 212
+    },
+    {
+      "n": 17,
+      "file": "bundle-017.tar",
+      "bytes": 26982400,
+      "sha256": "72ef5549aa3ab5fdfa0d5f99075a5f78580eaca2c3e32138925e3bf73b0e768c",
+      "readings": 229
+    },
+    {
+      "n": 18,
+      "file": "bundle-018.tar",
+      "bytes": 26961920,
+      "sha256": "5850d7e24fd1135cba2083738746b7865cacb0ce9d6b58e2763ea813ee332216",
+      "readings": 231
+    },
+    {
+      "n": 19,
+      "file": "bundle-019.tar",
+      "bytes": 27033600,
+      "sha256": "661b8c3bd4c2651c7d8751430fc80f66c86d02e6a16abc68f1806a5807654a80",
+      "readings": 258
+    },
+    {
+      "n": 20,
+      "file": "bundle-020.tar",
+      "bytes": 26992640,
+      "sha256": "5f8b92e8199e2239eb25208927cef862d67e6049d4189c50c09883ff1f4cd726",
+      "readings": 252
+    },
+    {
+      "n": 21,
+      "file": "bundle-021.tar",
+      "bytes": 27054080,
+      "sha256": "4c1fb109eb6529e83f414cabb0a8476c99635f138d27c7250393c3d81839ba4a",
+      "readings": 257
+    },
+    {
+      "n": 22,
+      "file": "bundle-022.tar",
+      "bytes": 27023360,
+      "sha256": "b467c06b6a71b960087f3c7f442feef3ab9c2b7e58b0e7659d3cd799d495a794",
+      "readings": 259
+    },
+    {
+      "n": 23,
+      "file": "bundle-023.tar",
+      "bytes": 27084800,
+      "sha256": "90779b41d618d352359ceff480418bb3a99f9c886e091e7a789b673b94cbe9e0",
+      "readings": 255
+    },
+    {
+      "n": 24,
+      "file": "bundle-024.tar",
+      "bytes": 27023360,
+      "sha256": "fb51435e6c63682117099e17bdad557e98ce5c99e7cefea67e337f48dee0fe43",
+      "readings": 243
+    },
+    {
+      "n": 25,
+      "file": "bundle-025.tar",
+      "bytes": 27136000,
+      "sha256": "7b3a17ea2b412365a95cf1d1bf2ffd7fc0b14dd809133df7031697a67710c6a6",
+      "readings": 268
+    },
+    {
+      "n": 26,
+      "file": "bundle-026.tar",
+      "bytes": 27043840,
+      "sha256": "be94c5514ee81f21c2e0a9660bf76c6cb486b0cc4639c0386365ad91dd921b77",
+      "readings": 239
+    },
+    {
+      "n": 27,
+      "file": "bundle-027.tar",
+      "bytes": 26982400,
+      "sha256": "599027ecca5d1da2f370a8466c672817ca44a8a30277a307fe3f68f2339895d0",
+      "readings": 232
+    },
+    {
+      "n": 28,
+      "file": "bundle-028.tar",
+      "bytes": 1320960,
+      "sha256": "355526403c43c9e736f20927afc8b28942d9751a50214f6e7300f3d52100d113",
+      "readings": 12
+    }
+  ],
+  "tiers": {
+    "curated": {
+      "title": "Prayers and chosen verses",
+      "detail": "The verse of the day, the prayers, and the hand-picked verses.",
+      "readings": 445,
+      "bundles": 3,
+      "bytes": 80312320
+    },
+    "self-contained": {
+      "title": "Verses in reach",
+      "detail": "Every verse the cross gives you unless you open the whole Bible.",
+      "readings": 6961,
+      "bundles": 28,
+      "bytes": 731996160
+    }
+  }
+}
